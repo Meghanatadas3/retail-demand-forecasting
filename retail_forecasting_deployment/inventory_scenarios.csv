@@ -1,0 +1,16 @@
+item_id,store_id,lead_time_days,target_service_level,expected_lead_time_demand,historical_lead_time_error_quantile,historical_error_windows,estimated_safety_stock,suggested_stock_quantity,method
+FOODS_1_046,TX_3,7,0.95,46.85433626174927,35.0,1900,35.0,82.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+FOODS_3_001,TX_1,7,0.95,0.42937276802392077,8.0,1900,8.0,9.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+FOODS_3_063,WI_3,7,0.95,5.999999999999999,7.0,1900,7.0,13.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+FOODS_3_164,TX_2,7,0.95,1.0,2.0,1900,2.0,3.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+FOODS_3_370,TX_1,7,0.95,40.0,13.0,1900,13.0,53.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOBBIES_1_002,TX_2,7,0.95,7.0,3.0,1900,3.0,10.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOBBIES_1_258,WI_1,7,0.95,0.0,5.0,1900,5.0,5.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOBBIES_1_349,TX_3,7,0.95,9.878349054298528,7.0,1900,7.0,17.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOBBIES_2_041,CA_4,7,0.95,0.0,2.0,1900,2.0,2.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOBBIES_2_096,CA_1,7,0.95,0.0,4.0,1900,4.0,4.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOUSEHOLD_1_162,TX_2,7,0.95,5.999999999999999,9.0,1900,9.0,15.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOUSEHOLD_2_002,TX_1,7,0.95,2.9999999999999996,6.0,1900,6.0,9.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOUSEHOLD_2_105,CA_3,7,0.95,2.7054638948254883,3.0,1900,3.0,6.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOUSEHOLD_2_180,CA_1,7,0.95,0.0,3.0,1900,3.0,3.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors
+HOUSEHOLD_2_511,WI_1,7,0.95,1.889865843125612,3.0,1900,3.0,5.0,Empirical 95th percentile of cumulative 7-day Seasonal Naive forecast errors

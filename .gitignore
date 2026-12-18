@@ -1,0 +1,15 @@
+# Original large Walmart datasets
+sell_prices.csv
+sales_train_validation.csv
+sales_train_evaluation.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env

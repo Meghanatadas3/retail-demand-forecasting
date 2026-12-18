@@ -1,0 +1,721 @@
+order,seasonal_order,converged,aic,warning_or_error
+"(1, 0, 1)","(1, 0, 1, 7)",True,911.5718400496527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-19154.714301384076,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-1921.033843674211,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,891.5208207879587,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,911.5718400496527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,940.3152494657337,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",False,-17448.890463549636,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-1780.2606752949578,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,911.5718400496527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,940.3152494657337,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,953.0972347004622,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-18113.840419830798,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-1487.0365875508314,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,940.3152494657337,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,953.0972347004622,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1130.9039497756921,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-18158.72650830458,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-1182.2053032567587,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,953.0972347004622,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1130.9039497756921,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5814.058204569286,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1287.3833819488061,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3034.703591395799,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4495.262747681953,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5749.268999158048,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5814.058204569286,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5878.3987565052075,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1287.3833819488061,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3059.8983200868934,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4544.827048764692,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5814.058204569286,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5878.3987565052075,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5942.297655774375,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1287.3833819488061,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3087.4080056403272,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4597.720134651494,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5878.3987565052075,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5942.297655774375,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6005.761729385875,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1287.3833819488061,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3111.8936663084246,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4645.864724290968,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5942.297655774375,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6005.761729385875,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.822622135383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1202.805686250565,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2552.73998880176,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,3828.2270087135084,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5038.851631831359,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.822622135383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5216.266053819197,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1202.805686250565,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2571.7346707147635,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,3884.603785930992,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.822622135383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5216.266053819197,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5303.325709738412,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1202.805686250565,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2592.72457326329,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,3929.1571600784782,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5216.266053819197,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5303.325709738412,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5387.50905340804,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1202.805686250565,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2611.5128845587697,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,3975.8454319072275,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5303.325709738412,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5387.50905340804,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5978.488902649232,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-19154.714301384076,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-819.6603128443918,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,5566.161441517729,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5978.488902649232,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6193.040140741194,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",False,-17448.890463549636,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-851.1813242758996,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5978.488902649232,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6193.040140741194,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,6370.033513455225,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-18113.840419830798,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-882.9815418979416,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6193.040140741194,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,6370.033513455225,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,6651.796641326866,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-18158.72650830458,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,536.0923380016799,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,6370.033513455225,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,6651.796641326866,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10124.992448894383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1839.3833171844785,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4850.976705387031,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,7515.910124058372,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,9963.800379351687,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10124.992448894383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10277.691157301688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1839.3833171844785,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4901.823511975099,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,7611.389591662928,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10124.992448894383,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10277.691157301688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10447.490963723756,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1839.3833171844785,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4961.196544730289,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,7705.381621504879,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10277.691157301688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10447.490963723756,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10607.043025427403,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1839.3833171844785,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,5013.263094146948,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,7795.252570648566,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10447.490963723756,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,10607.043025427403,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1160.0659495085918,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-19154.714301384076,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 1, 1)","(1, 1, 1, 7)",True,-28212.1073973428,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1139.0093679507495,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1160.0659495085918,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1193.689055872435,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",False,-17448.890463549636,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",False,-27386.05020554573,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,1160.0659495085918,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1193.689055872435,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1366.9859492150833,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-18113.840419830798,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-29256.131785512756,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,1193.689055872435,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1366.9859492150833,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1396.5547219430239,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-18158.72650830458,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 1, 1)","(1, 1, 1, 7)",False,-33342.75310821124,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,1366.9859492150833,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1396.5547219430239,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1898.412664971881,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,364.3221852970364,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,950.1269176716434,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1283.6376663171923,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1856.6268179128135,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1898.412664971881,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1902.9254972426556,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,364.3221852970364,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,974.015800561624,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1336.4748569690055,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1898.412664971881,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1902.9254972426556,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1933.2722749163954,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,364.3221852970364,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,979.8355450303891,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1354.8058571981112,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1902.9254972426556,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1933.2722749163954,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1940.1206397489568,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,364.3221852970364,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,986.5614255073197,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1392.3916198473166,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1933.2722749163954,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1940.1206397489568,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3207.331292525996,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,647.5114446721482,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1041.7833847266884,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1851.440445262019,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3094.9904311396167,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3207.331292525996,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3258.1518827981135,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,647.5114446721482,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1044.1594868293998,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1885.2475002468673,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3207.331292525996,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3258.1518827981135,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3317.7698791588277,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,647.5114446721482,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1046.6621797501894,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1936.828575583681,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3258.1518827981135,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3317.7698791588277,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3366.4478784694747,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,647.5114446721482,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1048.7978679910366,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2007.6226717802017,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3317.7698791588277,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3366.4478784694747,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4334.430079118681,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1041.8181648179675,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2214.3421713527723,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3216.973522958519,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4280.090701901335,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4334.430079118681,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4387.437629409688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1041.8181648179675,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2240.937528270537,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3272.546662171433,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4334.430079118681,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4387.437629409688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4449.18550517466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1041.8181648179675,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2261.3460305506123,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3343.5083200078916,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4387.437629409688,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4449.18550517466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4511.145636331047,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1041.8181648179675,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2282.2835272814777,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3382.2998063106943,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4449.18550517466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,4511.145636331047,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5065.356765943765,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2433.357369909286,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3652.7096293316777,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5013.015981581413,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5065.356765943765,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.25071668877,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2459.494595954314,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3730.793407280239,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5065.356765943765,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.25071668877,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5205.410741011416,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2487.7358185227304,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3805.000215939782,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5117.25071668877,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5205.410741011416,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5311.17689984346,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2529.746585511259,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3870.843868720758,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5205.410741011416,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,5311.17689984346,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1888.9779903044466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-19154.714301384076,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-568.2541407269243,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1602.1963943310986,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1888.9779903044466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1993.5409437806695,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",False,-17448.890463549636,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-596.0445632545516,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1888.9779903044466,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1993.5409437806695,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2112.2320959288527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-18113.840419830798,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-624.1142235248146,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1993.5409437806695,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2112.2320959288527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2198.4569563743407,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",False,-18158.72650830458,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Maximum Likelihood optimization failed to converge. Check mle_retvals"
+"(1, 0, 1)","(1, 0, 1, 7)",True,-650.9604478364824,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2112.2320959288527,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2198.4569563743407,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2362.4916607675514,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-568.5900235216393,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,974.7134372974093,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2230.319474194462,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2362.4916607675514,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2409.825952860276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-581.7924624397685,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1004.1545780784197,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2362.4916607675514,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2409.825952860276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2470.3735856354488,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-599.037206125965,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1084.6656774667595,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2409.825952860276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2470.3735856354488,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2548.1710301939506,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,-7461.064283078596,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,-555.3758125420472,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,1124.098219529284,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2470.3735856354488,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 0, 1)","(1, 0, 1, 7)",True,2548.1710301939506,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3062.3810432718137,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,735.3015471949323,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1558.586578520673,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,2148.531675268018,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3008.092531862211,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3062.3810432718137,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3105.710036274709,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,735.3015471949323,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1570.1735602865035,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,2173.3145725004897,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3062.3810432718137,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3105.710036274709,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3135.712582527278,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,735.3015471949323,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1586.1335376162865,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,2194.129040326884,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3105.710036274709,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3135.712582527278,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3172.356419781761,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,735.3015471949323,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,1598.6177636425205,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,2224.699029588709,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3135.712582527278,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3172.356419781761,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4827.366647226459,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,977.9141016528847,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2230.011403187772,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3515.8219922852877,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4757.437581654594,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4827.366647226459,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4889.201321576238,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,977.9141016528847,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2266.502848278107,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3587.9083262998597,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4827.366647226459,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4889.201321576238,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4979.988633352276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,977.9141016528847,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2299.936681400501,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3648.5656350832332,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4889.201321576238,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4979.988633352276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,5044.1287936202425,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,977.9141016528847,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,2326.6399350871125,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,3698.3357754898293,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,4979.988633352276,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(1, 1, 1)","(1, 1, 1, 7)",True,5044.1287936202425,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6634.220712171138,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1424.9926311552122,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3324.7120597995654,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5044.48015267126,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6517.290610641635,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6634.220712171138,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6794.590877087032,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1424.9926311552122,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3357.1121887518802,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5106.182947803678,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6634.220712171138,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6794.590877087032,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6900.537596911541,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1424.9926311552122,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3390.1231372057723,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5166.272526527537,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6794.590877087032,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6900.537596911541,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6988.897735636664,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,1424.9926311552122,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,3421.145317176235,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,5228.662889585845,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6900.537596911541,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
+"(0, 1, 1)","(0, 1, 1, 7)",True,6988.897735636664,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed)."
